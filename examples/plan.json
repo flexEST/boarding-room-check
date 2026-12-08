@@ -1,0 +1,23 @@
+{
+  "students_per_chaperone": 3,
+  "roster": [
+    {"id": "S1", "role": "student", "needs_accessible_bed": true},
+    {"id": "S2", "role": "student", "needs_accessible_bed": false},
+    {"id": "S3", "role": "student", "needs_accessible_bed": false},
+    {"id": "S4", "role": "student", "needs_accessible_bed": false},
+    {"id": "C1", "role": "chaperone", "needs_accessible_bed": false},
+    {"id": "C2", "role": "chaperone", "needs_accessible_bed": false}
+  ],
+  "rooms": [
+    {"id": "North", "beds": 4, "accessible_beds": 1},
+    {"id": "South", "beds": 3, "accessible_beds": 0}
+  ],
+  "assignments": [
+    {"person": "S1", "room": "North"},
+    {"person": "S2", "room": "North"},
+    {"person": "S3", "room": "North"},
+    {"person": "C1", "room": "North"},
+    {"person": "S4", "room": "South"},
+    {"person": "C2", "room": "South"}
+  ]
+}
